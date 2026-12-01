@@ -1,0 +1,12 @@
+Повторная проверка от 01.12.2026
+Сверены 19 Git blob SHA исходного ZIP и опубликованного main: все совпадают.
+Среда: Linux, GCC 14.2.0, Boost 1.83, SQLite 3.46.1.
+cmake -S . -B /tmp/bdds-audit/build -DCMAKE_BUILD_TYPE=Release: OK (предупреждение CMP0167)
+cmake --build /tmp/bdds-audit/build -j2: OK
+ctest --test-dir /tmp/bdds-audit/build --output-on-failure: 1/1
+variant_tests: 20/20 passed
+rest_server 18081 + python3 tests/http_test.py 18081: 22/22 checks passed
+Включая валидный расчёт 300000 / 350000 / 1.75, ошибки 400, 401, 403, изоляцию истории, завершение сессии.
+Исходный проект mal-corp/rest-c изучен через GitHub: main.cpp, CMakeLists.txt, frontend/index.html, task.hpp, database.hpp, auth.hpp. Проверено однозначное совпадение всех шести замен в prepare_upstream.py.
+Прямой git clone в среде проверки: Could not resolve host: github.com. Сборка исходного rest-c и выполнение интеграционного сценария на нём не подтверждены.
+Два числовых примера задания не совпадают с моделью; преподаватель её пока не согласовал.
