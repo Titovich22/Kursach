@@ -1,0 +1,12 @@
+[ 50%] Built target variant_tests
+[ 75%] Building CXX object CMakeFiles/rest_server.dir/src/main.cpp.o
+[100%] Linking CXX executable rest_server
+[100%] Built target rest_server
+Internal ctest changing into directory: /tmp/bdds-build
+Test project /tmp/bdds-build
+    Start 1: variant71
+1/1 Test #1: variant71 ........................   Passed    0.04 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.04 sec

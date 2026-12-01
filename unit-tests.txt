@@ -1,0 +1,21 @@
+PASS | Example 1: net 300000
+PASS | Example 1: closing 350000
+PASS | Example 1: ratio 1.75
+PASS | Example 2: 300000 / 400000 / 1.30
+PASS | Surplus
+PASS | Deficit
+PASS | Zero balance with payments
+PASS | All zero / undefined ratio
+PASS | Signed investing inflow
+PASS | Maximum inputs
+PASS | Minimum signed inputs
+PASS | Negative operating inflow
+PASS | Negative operating outflow
+PASS | Negative investing outflow
+PASS | Out of upper bound
+PASS | Out of lower bound
+PASS | String instead of number
+PASS | Overflow and malformed JSON
+PASS | Missing and empty
+PASS | Duplicate / trailing comma / extra field
+20/20 passed

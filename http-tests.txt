@@ -1,0 +1,23 @@
+PASS | health | 200
+PASS | guest calc | 401
+PASS | guest tests | 401
+PASS | bad password | 401
+PASS | login user1 | 200
+PASS | login admin1 | 200
+PASS | login owner1 | 200
+PASS | user tests denied | 403
+PASS | valid calculation | 200
+PASS | net cash flow | Чистый денежный поток: 300000.00
+PASS | closing balance | Сальдо на конец периода: 350000.00
+PASS | ratio | Коэффициент достаточности: 1.75
+PASS | history contains result | {'net_cash_flow': 'Чистый денежный поток: 300000.00', 'closing_balance': 'Сальдо на конец периода: 350000.00', 'sufficiency_ratio': 'Коэффициент достаточности: 1.75', 'liquidity': 'surplus'}
+PASS | invalid data rejected | 400
+PASS | invalid result not stored | [{'id': 1, 'datetime': '2026-12-01 18:35:51', 'input': {'operating_inflows': 500000, 'operating_outflows': 300000, 'investing_inflows': 200000, 'investing_outflows': 100000, 'opening_balance': 50000}, 'result': {'net_cash_flow': 'Чистый денежный поток: 300000.00', 'closing_balance': 'Сальдо на конец периода: 350000.00', 'sufficiency_ratio': 'Коэффициент достаточности: 1.75', 'liquidity': 'surplus'}}]
+PASS | admin history isolated | []
+PASS | admin tests | 200
+PASS | admin suite passed | 20
+PASS | owner tests | 200
+PASS | logout | 200
+PASS | revoked token | 401
+PASS | unknown route | 404
+22/22 checks passed
