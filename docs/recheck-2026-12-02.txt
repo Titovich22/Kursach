@@ -1,0 +1,42 @@
+Повторная проверка от 02.12.2026
+Linux, GCC 14.2.0, Boost 1.83, SQLite 3.46.1.
+Сборка CMake Release: rest_server, variant_tests, http_tests — успешно.
+Предупреждение CMake CMP0167 (поиск Boost), не ошибка сборки.
+ctest: 1/1; variant_tests: 20/20.
+Запущен rest_server на 127.0.0.1:18081 с чистой БД.
+http_tests 18081 (C++17): 22/22.
+PASS | health
+PASS | guest calc
+PASS | guest tests
+PASS | bad password
+PASS | login user1
+PASS | login admin1
+PASS | login owner1
+PASS | user tests denied
+PASS | valid calculation
+PASS | net cash flow
+PASS | closing balance
+PASS | ratio
+PASS | history contains result
+PASS | invalid data rejected
+PASS | invalid result not stored
+PASS | admin history isolated
+PASS | admin tests
+PASS | admin suite passed
+PASS | owner tests
+PASS | logout
+PASS | revoked token
+PASS | unknown route
+
+Git blob SHA проверенных файлов:
+c71fb593a007ecf802c876d139659c2be3ac903e tests/http_test.cpp
+e4b9b171267af2b3640e9743754192e123b71c98 CMakeLists.txt
+56b87958548090abc522e6c0b6f2e02932335754 src/main.cpp
+514cc91861a18fc37f60280ff77f70684e917643 src/modules/individual/variant_mine.hpp
+16904c9bb19aada170b96070abb3c10433608720 src/modules/individual/variant_tests.hpp
+22fef516b928dfe53b51ae9de34bd8ffc7a5d51b tests/test_main.cpp
+1d981885471520ec1de8a7c8fa6eaff67dadc1f7 frontend/index.html
+f1ca6cac5c3fae9fc1bb561d09958a028595342c integration/task.hpp
+
+Проверка самостоятельного стенда, не оригинального сервера преподавателя.
+Оригинальный сервер не собран в данной проверке. Расхождение с примерами задания не устранено подгонкой формул.
